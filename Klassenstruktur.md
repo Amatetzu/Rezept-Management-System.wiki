@@ -1,0 +1,1 @@
+![Klassenstruktur](https://github.com/Amatetzu/Rezept-Management-System/blob/main/imgs/class_structure.png)
