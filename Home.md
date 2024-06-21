@@ -1,4 +1,4 @@
-Willkommen Rezept-Management-System (RZM) wiki!
+Willkommen zum Rezept-Management-System (RZM) wiki!
 
 
 RZM ist ein kleines Softwareprojekt, welches im Zweitsemester-Modul "Softwareentwicklung" an der TU Bergakademie Freiberg von Yasmin Hempelt und Mika Berthold entwickelt wird/wurde.
